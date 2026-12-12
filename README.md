@@ -62,6 +62,7 @@
 | `final_1` (`0.75 × S + 0.25 × tabicl_allc`) | **`0.65602`** | **`0.65403`** | Passes `S5` (`+0.00009`, $t = 3.18$, `5/5` folds vs predecessor) |
 | `final_2` (7-member hedge) | **`0.65674`** | `0.65380` | Passes `S5` (`+0.00010`, $t = 2.12$, `4/5` folds vs predecessor) |
 
+* **Final result:** 40th on the private leaderboard (top 30 advanced), up from 57th of 102 scored teams on the public leaderboard at close. The technical report was written before the private results, so it only covers the public ranking.
 * **Rejected ideas reported with evidence:** Credit-ratio transforms alone, pair counts, target-encoded kNN/Bayesian features, OpenFE search (`F4`, rejected because gain matched selection optimism), monotone constraints, and stacking meta-learners all failed validation checks and were excluded.
 * **Nested weight-selection audit (`N1`, `N2`):** Found no further gain (`+0.00006`, $t = 0.60$, `3/5` for `N1`; `+0.00000` for `N2`), confirming late-stage gains honestly at the $10^{-4}$ scale.
 
